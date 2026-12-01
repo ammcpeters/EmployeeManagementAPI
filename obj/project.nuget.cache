@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "0CwRt68LzNI=",
+  "success": true,
+  "projectFilePath": "C:\\Code\\EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\angel\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.2\\microsoft.aspnetcore.openapi.10.0.2.nupkg.sha512",
+    "C:\\Users\\angel\\.nuget\\packages\\microsoft.openapi\\2.12.0\\microsoft.openapi.2.12.0.nupkg.sha512",
+    "C:\\Users\\angel\\.nuget\\packages\\microsoft.openapi.yamlreader\\2.12.0\\microsoft.openapi.yamlreader.2.12.0.nupkg.sha512",
+    "C:\\Users\\angel\\.nuget\\packages\\sharpyaml\\2.1.4\\sharpyaml.2.1.4.nupkg.sha512"
+  ],
+  "logs": []
+}
